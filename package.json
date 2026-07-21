@@ -1,0 +1,16 @@
+{
+  "name": "rp-factory-bonus-bot",
+  "version": "1.0.0",
+  "description": "Discord Bot for RP Factory attendance verification, live dashboard tracking, bonus list generation, and RP ticket notification.",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/index.js",
+    "deploy": "node src/deployCommands.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.18.0",
+    "dotenv": "^16.4.7",
+    "sql.js": "^1.12.0"
+  }
+}
